@@ -13,4 +13,4 @@ WHERE status IN ('KHACH_HUY', 'QUAN_DONG_CUA', 'KHONG_CO_TAI_XE', 'BOM_HANG');
 -- Ưu điểm: Là tiêu chuẩn vàng để lọc nhiều giá trị trên cùng một cột tốc độ xử lý của Database thường nhanh hơn
 -- Nhược điểm: Nếu Backend gửi xuống một mảng rỗng khiến câu lệnh thành IN (), SQL sẽ báo lỗi cú pháp ngay lập tức.
 
--- => Nên dùng phương pháp IN
+--  Nên dùng phương pháp IN
